@@ -84,14 +84,14 @@ class HomePage extends StatelessWidget {
                     child: const CircleAvatar(
                       radius: 65,
                       backgroundImage:
-                          AssetImage("../images/profile.jpeg"),
+                          AssetImage("../images/images.jpg"),
                     ),
                   ),
 
                   const SizedBox(height: 20),
 
                   const Text(
-                    "De' Arsyil Putera Pertama",
+                    "Ray Nazhan Jonathan",
                     textAlign: TextAlign.center,
                     style: TextStyle(
                       fontSize: 24,

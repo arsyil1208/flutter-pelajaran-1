@@ -50,7 +50,7 @@ class Page2 extends StatelessWidget {
                   ),
                   SizedBox(height: 14),
                   Text(
-                    "De' Arsyil Putera Pertama",
+                    "Ray Nazhan Jonathan",
                     textAlign: TextAlign.center,
                     style: TextStyle(
                       fontSize: 18,
@@ -76,7 +76,7 @@ class Page2 extends StatelessWidget {
               title: "About",
               icon: Icons.person_outline,
               content:
-                  "De' Arsyil Putera Pertama adalah seorang pelajar dari jurusan Pengembangan Perangkat Lunak dan Gim (PPLG) yang memiliki minat besar pada dunia teknologi dan software development. Ia juga gemar mendengarkan musik sebagai sarana relaksasi dan inspirasi.",
+                  "Ray Nazhan Jonathan adalah seorang pelajar dari jurusan Pengembangan Perangkat Lunak dan Gim (PPLG) yang memiliki minat besar pada dunia teknologi dan software development. Ia juga gemar mendengarkan musik sebagai sarana relaksasi dan inspirasi.",
             ),
 
             const SizedBox(height: 16),
@@ -85,7 +85,7 @@ class Page2 extends StatelessWidget {
               title: "History",
               icon: Icons.history,
               content:
-                  "Selama menempuh pendidikan di jurusan PPLG, De' Arsyil Putera Pertama aktif mengembangkan kemampuan di bidang pemrograman dan pembuatan aplikasi.\n\nIa pernah membuat proyek web menggunakan HTML, CSS, dan JavaScript, serta berkontribusi dalam pengembangan aplikasi mobile mulai dari desain UI hingga implementasi fitur.",
+                  "Selama menempuh pendidikan di jurusan PPLG, Ray Nazhan JonathanPutera Pertama aktif mengembangkan kemampuan di bidang pemrograman dan pembuatan aplikasi.\n\nIa pernah membuat proyek web menggunakan HTML, CSS, dan JavaScript, serta berkontribusi dalam pengembangan aplikasi mobile mulai dari desain UI hingga implementasi fitur.",
             ),
 
             const SizedBox(height: 16),
